@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- App Colors -->
+    <color name="background_dark">#FF1A1A1A</color>
+    <color name="background_light">#FF2D2D2D</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FFCCCCCC</color>
+    <color name="ptt_button">#FF4CAF50</color>
+    <color name="ptt_button_border">#FF2E7D32</color>
+    <color name="button_secondary">#FF757575</color>
+    <color name="test_button">#FF2196F3</color>
+    <color name="accent">#FF03DAC5</color>
+</resources> 

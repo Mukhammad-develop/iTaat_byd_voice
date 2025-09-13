@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">TaatHud</string>
+    <string name="voice_assistant">Voice Assistant</string>
+    <string name="hold_to_speak">Hold to Speak</string>
+    <string name="listening">Listening...</string>
+    <string name="processing">Processing...</string>
+    <string name="service_running">Voice service is running</string>
+    <string name="service_stopped">Voice service is stopped</string>
+    <string name="wake_word_enabled">Wake word detection enabled</string>
+    <string name="wake_word_disabled">Wake word detection disabled</string>
+    <string name="mock_mode">Test Mode</string>
+    <string name="byd_sdk_mode">BYD SDK Mode</string>
+    <string name="settings">Settings</string>
+    <string name="test_commands">Test Commands</string>
+    <string name="permissions_required">Permissions required for voice assistant</string>
+</resources> 
